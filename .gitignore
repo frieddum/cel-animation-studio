@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+work/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+*.wav
+*.mp4
+*.zip
+*.key
