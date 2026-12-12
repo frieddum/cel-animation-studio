@@ -1,4 +1,4 @@
 interface:
-  display_name: "Мультфильм кодом"
-  short_description: "От смешной сцены до анимации, проверки слоёв и MP4"
-  default_prompt: "Используй $cel-animation-studio, чтобы придумать и собрать короткий рисованный мультфильм с движением, звуком и проверкой слоёв."
+  display_name: "Cel Animation Studio"
+  short_description: "Animate a short, check the layers, and render an MP4"
+  default_prompt: "Use $cel-animation-studio to come up with a short hand-drawn cartoon, animate it, add sound, and check the layer order."

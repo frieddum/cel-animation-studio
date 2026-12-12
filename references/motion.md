@@ -1,40 +1,40 @@
-# Движение, рисунки и перекрытия
+# Motion, drawings, and overlaps
 
-## До первой чистовой позы
+## Before you finish the first pose
 
-Собери лист модели с ростом, пропорциями, цветами, одеждой, ведущей рукой, количеством пальцев по стилю и фронтом, профилем, спиной. Добавь образец «сел», «взял», «отпустил» и самую сильную эмоцию. Сравни силуэты в размере телефона. Зафиксируй толщину контура и направление света. Если красота держится на нарисованном оригинале, используй сменные рисунки той же руки.
+Make a model sheet. Record the character's height, proportions, colors, clothes, dominant hand, and how many fingers you draw in this style. Include front, profile, and back views. Add poses for sitting down, picking something up, letting go, and the strongest emotion in the scene. Check the silhouettes at phone size. Set the line weight and light direction. If the appeal depends on the original drawing, use replacement drawings of the same hand.
 
-Для каждого кадра определи, что остаётся в базовом изображении. Подними движущийся фрагмент на отдельный прозрачный лист. Восстанови то, что открывалось за ним. Убери старую кисть, манжету, рукав, тень, отсоединённые кончики пальцев, прежний предмет и отражение. Спрячь активную руку и посмотри на основу. Любая оставшаяся рука на том же плече станет лишней при сборке.
+For each frame, decide what stays in the base image. Move the part that changes onto its own transparent cel and restore the artwork it used to cover. Remove the old hand, cuff, sleeve, shadow, stray fingertips, original prop, and reflection from the base. Hide the moving arm and inspect what's left. Any arm still attached to that shoulder will become an extra arm in the composite.
 
-Проверь RGBA на белом, чёрном и шахматном фоне. Сохрани одинаковый холст и точку регистрации для сменных век и ртов. Для обрезанного спрайта храни исходное смещение и локальную точку вращения. Маску перемещай вместе с рисунком. Отдельная маска стола или дверного проёма остаётся на своей декорации. Зафиксируй зерно, если оно должно оставаться на бумаге.
+Check RGBA artwork against white, black, and a checkerboard. Keep the same canvas size and registration point for replacement eyelids and mouths. For a cropped sprite, save the original offset and local pivot. Move the mask with its drawing. A separate mask for a table or doorway stays with the set. If the grain belongs to the paper, keep it fixed to that surface.
 
-## Как движется персонаж
+## Make the character move
 
-1. Разложи действие на опорные позы. Сначала поза решения, затем подготовка, контакт, крайнее положение, осадка и новая устойчивая поза. Мысленно выключи камеру. Без движения камеры зритель должен видеть, что сделал герой.
-2. Сначала взгляд на цель. Чуть позже разворот головы, грудной клетки, таза. Для тяжести смести центр массы на опорную ногу и дай колену принять вес. Помпон, уши, подол или ремешок продолжают движение с задержкой и затухают в разное время.
-3. Выбери ритм под стиль. При 24 кадрах/с удерживай некоторые рисунки по два кадра, быстрое касание рисуй на каждом. Меняй расстояние между соседними позами. Предмет при падении стартует медленно, перед ударом проходит больше за кадр. После удара уменьши высоту и длительность отскока. Не замедляй падение прямо над полом.
-4. Моргни на смене мысли. Для резкого пробуждения сперва слегка подними веко, затем открой глаза с перебором. Для смущения отведи взгляд, останови руки на полпути. В паузе выбери одну живую деталь. Ровный синус для каждой части тела создаёт качку.
-5. Для шага нарисуй касание пяткой, приём веса, проход второй ноги, подъём и новое касание. На опоре координата ступни в мире постоянна. Поворачивай носок при отрыве. Проверь тень и противоход рук. Для четвероногого разметь опоры всех лап отдельно.
+1. Break the action into key poses. Start with the decision, then anticipation, contact, the extreme, the settle, and a new stable pose. Imagine the camera locked off. The audience should still be able to tell what the character did.
+2. Let the eyes find the target first. The head, rib cage, and pelvis turn a little later. To convey weight, shift the center of mass over the supporting leg and let the knee take the load. A pom-pom, ears, a hem, or a strap will follow through and settle at different times.
+3. Match the timing to the style. At 24 fps, hold some drawings for two frames and draw a fast touch on every frame. Vary the spacing between successive poses. A falling object starts slowly and covers more distance per frame as it approaches impact. Make each bounce lower and shorter. Avoid slowing the fall just above the floor.
+4. Place a blink at a change of thought. For a sudden awakening, lift the eyelid a little, then open the eyes wider than their final pose. To show embarrassment, let the gaze drift away and stop the hands mid-gesture. Keep one small detail alive during a pause. Giving every body part a steady sine wave makes the whole character bob.
+5. For a step, draw heel contact, weight acceptance, the other leg passing, the rise, and the next contact. Keep the planted foot fixed in world coordinates. Roll off the toe at lift-off. Check the shadow and the opposing arm swing. For a quadruped, mark the support phase of each paw separately.
 
-## Рука, которую можно согнуть
+## Draw an arm that bends
 
-Поставь плечо под одеждой и нарисуй перекрытие на стыке. Длину плеча и предплечья измерь на листе модели. Для обычной руки используй `elbow(shoulder, wrist, upper, lower, side)` из `stage.py`. Он вычисляет пересечение двух окружностей. Закрепи сторону сгиба для всего жеста, отслеживай разворот и не допускай скачка через прямой угол разгибания. При недосягаемой цели наклони корпус или поставь шаг. При движении к камере задай отдельную позу с перспективным сокращением.
+Place the shoulder under the clothes and draw enough overlap at the joint. Measure the upper arm and forearm on the model sheet. For a standard arm, use `elbow(shoulder, wrist, upper, lower, side)` from `stage.py`. It finds the intersection of two circles. Keep the bend on the same side throughout the gesture. Track the rotation and prevent the elbow from flipping when the arm straightens. If the target is out of reach, lean the torso forward or take a step. Draw a separate foreshortened pose for motion toward the camera.
 
-Построй внешний и внутренний контуры раздельно, с объёмом плеча, мягким локтем и сужением к запястью. Направь манжету поперёк предплечья, перекрой её кистью. Внутреннюю складку локтя нарисуй короткой чертой. Убери двойной шов на стыке. Одна ломаная с большой толщиной и острым соединением даёт резиновую трубу с шипом. Сравни фактуру и цвет кисти с лицом. Различай левую и правую ладонь по большому пальцу.
+Draw the outer and inner contours separately. Give the upper arm volume, soften the elbow, and taper toward the wrist. Set the cuff across the forearm and let the hand overlap it. Use a short line for the inner elbow crease. Remove the double seam at the joint. A single thick, angular stroke produces a rubber tube with a spike at the bend. Compare the hand's texture and color with the face. Use the thumb to tell the left palm from the right.
 
-**Пример захвата в 24 кадрах/с.** Кадры 0–4 дают взгляд, 5–9 короткий отвод, 10–16 движение по дуге с раскрытием пальцев, 17 касание, 18–20 закрытие пальцев и принятие веса, 21–32 перенос, 33 опора на стол, 34–36 разжим, 37–46 уход пустой кисти. Подстрой время под массу. Между 18 и 33 веди либо предмет от хвата, либо запястье от ручки. Вычисляй положение второй точки из локального смещения с учётом поворота. Проверь совпадение нарисованных контуров независимо от математики.
+**Example grip at 24 fps.** Use frames 0–4 for the glance, 5–9 for a brief pullback, and 10–16 for an arcing reach with the fingers opening. Make contact on 17. Close the fingers and take the weight on 18–20. Carry the object on 21–32 and let it rest on the table on 33. Open the grip on 34–36 and withdraw the empty hand on 37–46. Adjust the timing for the object's weight. From frame 18 through 33, drive the prop from the grip or the wrist from the handle. Compute the second point from its local offset, accounting for rotation. Check the drawn contours for contact even when the coordinates agree.
 
-## Кто перед кем
+## Decide what goes in front
 
-Пиши порядок от дальнего к ближнему отдельно для каждой фазы. Неподвижный глобальный порядок для всей сцены часто неверен.
+Write the layer order from back to front for each phase. A single stacking order rarely works for an entire scene.
 
-| Ситуация | Порядок и переход | Контроль |
+| Situation | Layer order and transition | What to check |
 |---|---|---|
-| Ручка пакета | Дальняя ладонь → ручка → ближние пальцы | Есть пиксели ручки за пальцами, пакет следует за хватом до отпускания |
-| Опускание в банку | Задний эллипс → предмет → ближняя стенка и край | Проверить вход через отверстие, отсутствие торчащего дна, момент исчезновения |
-| Передача | Дающий ведёт → короткий общий контакт → принимающий ведёт | Вещь одна. У второй руки собственная точка хвата. В кадре передачи позиция не скачет |
-| Стол и тарелка | Стул → таз и ноги → передний край стола → тарелка → кисть над ней | Не закрыть столом рукав целиком, не вывести колени поверх столешницы |
-| Рука у лица | Дальнее плечо за головой, ближняя кисть перед щекой, чёлка по замыслу | Отдельно проверить глаз, большой палец, крепление руки к корпусу и контакт с предметом |
-| Вход за стойку | Персонаж проходит позади маски стойки. В момент выхода кисть может обогнуть край | Смена глубины происходит под естественным перекрытием. Не переворачивать порядок всего персонажа |
+| Bag handle | Palm behind → handle → fingers in front | Handle pixels lie behind the fingers. The bag follows the grip until release |
+| Lowering a prop into a jar | Back half of the rim → prop → front wall and rim | The prop enters through the opening, its bottom stays inside the jar, and it disappears on the right frame |
+| Handoff | Giver leads → brief shared contact → receiver leads | There is one prop. The second hand has its own grip point. The prop stays in place at the transfer |
+| Table and plate | Chair → pelvis and legs → front edge of the table → plate → hand above it | The sleeve remains visible and the knees stay below the tabletop |
+| Hand near a face | Far shoulder behind the head, near hand in front of the cheek, bangs placed as intended | Check the eye, thumb, shoulder attachment, and contact with the prop separately |
+| Moving behind a counter | The character passes behind the counter mask. On the way out, the hand may come around the edge | Change depth under natural cover. Keep the rest of the character in the correct stacking order |
 
-Проверь кадры сразу до, в момент и после каждого изменения глубины. Для предметов, которые нельзя видеть насквозь, поставь контрольные точки по краю и внутри. Для стекла оцени цвет, блики и видимую часть через отдельную маску. Проверка непрозрачных пикселей не моделирует оптику.
+Inspect the frames immediately before, during, and after each depth change. For opaque objects, place probes along the edge and inside the silhouette. For glass, use a separate mask to judge color, reflections, and how much shows through. Opaque-pixel checks can't simulate the optics of glass.

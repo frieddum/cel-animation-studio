@@ -1,4 +1,4 @@
-"""Ещё пять минут. Edit SHOTS, choreography, art and sound together."""
+"""Five More Minutes. Edit SHOTS, choreography, art and sound together."""
 from math import sin, cos, pi
 from random import Random
 

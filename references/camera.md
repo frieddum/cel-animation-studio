@@ -1,40 +1,40 @@
-# Камера и монтаж
+# Camera and editing
 
-Каждый план отвечает на вопрос зрителя. Сначала определи, какая деталь должна стать понятной и когда. После выбери размер плана, высоту, преграду перед камерой и способ склейки.
+Each shot answers a question for the audience. First decide what detail needs to register and when. Then choose the shot size, camera height, foreground elements, and how to cut to the next shot.
 
-## Миниатюра на пяти планах
+## A five-shot short
 
-Это монтажная запись примера `assets/short.py` при 24 кадрах/с. Правая граница интервала уже принадлежит следующему плану.
+This is the edit of `assets/short.py` at 24 fps. The table includes the last frame of each shot. In the code, each interval ends at the first frame of the next shot.
 
-| Кадры | Что видит зритель | Почему отсюда | Точка склейки |
+| Frames | What the audience sees | Why this angle works | When to cut |
 |---|---|---|---|
-| 0–29 | Будильник подпрыгивает | Слышно и видно источник помехи | Зритель ждёт, кто проснётся |
-| 30–57 | Глаза совы | Веко и взгляд рифмуются с повторным звоном | Глаза уже нашли цель справа |
-| 58–103 | Сова, часы, банка | Один общий план доказывает, что предмет взят со стола. Понятно расстояние до банки | Часы прошли верх дуги |
-| 104–127 | Хват, циферблат и край банки | Укрупнение сохраняет движение вниз. Видно отпускание и исчезновение | Крыло почти вышло, часы скрылись |
-| 128–191 | Снова знакомая композиция | Зритель может сравнить банку и сову до и после в одном кадре | Хватит времени увидеть новую реакцию |
+| 0–29 | The alarm clock jumps | We see and hear what's causing the disturbance | The audience is waiting to see who wakes up |
+| 30–57 | The owl's eyes | The eyelid and the glance echo the next ring | The owl has spotted the target on the right |
+| 58–103 | The owl, clock, and jar | One wide shot shows the clock leaving the table and establishes the distance to the jar | The clock has passed the top of its arc |
+| 104–127 | The grip, clock face, and rim of the jar | The closer shot carries the downward motion through the cut. We see the release and the clock disappear | The wing is almost out of frame and the clock is hidden |
+| 128–191 | The familiar composition returns | The owl and jar are back in the same frame so we can compare them with the earlier shot | Hold long enough for the new reaction to register |
 
-Попробуй убрать вставку с краем банки. Если зритель не уверен, куда делся предмет, верни её. Если сцену легко считывают по силуэту, длинный непрерывный план иногда смешнее.
+Try removing the insert of the jar rim. Put it back if viewers aren't sure where the clock went. When the silhouette tells the whole story, a long uninterrupted take can be funnier.
 
-## Перед съёмкой
+## Before you animate
 
-1. Быстро начерти вид сверху. Поставь героев A и B, предмет, направление хода, ближайший край стола, источник света и камеры. При диалоге держи встречные взгляды. Для осознанной смены стороны покажи переход через ось в движении, нейтральный ракурс или новую географию.
-2. Запиши координаты мира один раз. Для плоского плана `screen = (world - center) * zoom + viewport/2`. Применяй преобразование к рисунку, точке хвата, тени и маске согласованно. Проверяй двойное применение к уже зарегистрированным слоям. Для глубины отдели дальнее окно, персонажей и ближнюю раму. Рука и её предмет живут на одной глубине.
-3. Проверь горизонт и масштаб. Ноги привязаны к полу, таз сидящего к сиденью, локоть к столешнице. Сравни высоту глаз у стоящего и сидящего. Для нового ракурса перерисуй поворот головы, рёбра мебели и отверстие чашки. Простое растяжение портит перспективу.
-4. На каждом стыке отметь экранную сторону, направление движения, фазу шага, руку, состояние вещи, свет и место внимания. Поставь рядом последние три кадра и первые три следующего плана. При склейке на ударе оставь один момент удара.
-5. Если камера движется, задай её исходную точку, мотив, момент старта и остановки. Пример — персонаж уходит направо, камера задерживается на оставленной перчатке. Не веди непрерывный наезд на говорящий рот. Пауза работает лучше, когда зритель успевает сам заметить перемену.
+1. Sketch a quick overhead view. Mark characters A and B, the prop, direction of travel, the near edge of the table, the light source, and the cameras. Match opposing eyelines in dialogue. If you deliberately cross the line of action, show the crossing in motion, use a neutral angle, or reestablish the geography.
+2. Define world coordinates once. For a flat shot, use `screen = (world - center) * zoom + viewport/2`. Apply the same transform to the artwork, grip point, shadow, and mask. Check that you haven't transformed an already registered layer twice. For depth, separate the distant window, the characters, and the near frame. Keep the hand and the prop it holds on the same depth plane.
+3. Check the horizon and scale. Feet meet the floor, a seated character's pelvis rests on the seat, and an elbow touches the tabletop. Compare standing and seated eye levels. For a new angle, redraw the head turn, the edges of the furniture, and the opening of the cup. Stretching a drawing distorts perspective.
+4. At each cut, note screen position, direction of movement, phase of the step, which hand is in use, the state of the prop, lighting, and the viewer's point of attention. Line up the last three frames of one shot with the first three of the next. When cutting on impact, show the hit only once.
+5. For a moving camera, choose a starting position, a reason to move, and the moments to start and stop. A character might exit to the right while the camera lingers on a glove left behind. Avoid a continuous push toward a talking mouth. A pause works best when the audience gets time to spot the change.
 
-## Рецепты для других сцен
+## Setups for other scenes
 
-- **Два собеседника.** Дай короткий общий с обоими. Через плечо удержи в расфокусе край силуэта ближнего. Дай услышать начало вопроса до перехода на слушателя. В момент, когда тот прячет ключ, останься на нём ещё на часть ответа. Убедись, что плечо не съело пальцы.
-- **Передача через стол.** Поставь предмет между двумя профилями. Дай вставку на два разных хвата. После смены владельца покажи пустую руку отправителя. Вставка скрывает сложную смену позы только при совпадении действия по обе стороны.
-- **Погоня.** Один раз установи направление. Чередуй длинный боковой план с короткими деталями контакта. Перед разворотом дай видеть препятствие и торможение. В точке разворота измени направление корпуса раньше ускорения.
-- **Зловещая пауза.** Верни ровно тот же статичный угол. Сохрани свет, зерно и геометрию, подмени один предмет. Удержи фон, пока герой в переднем плане только начинает оборачиваться.
-- **Вертикаль.** Переставь действующих лиц по глубине или разнеси действие между двумя планами. Оставь место интерфейсу и подписям. Проверь на маленьком экране глаза, пальцы, конец дуги, край предмета и финальную улику. Свободное место можно занять декорацией. Центровой кроп часто разрезает собеседников.
+- **Two people talking.** Start with a brief two-shot. In the over-the-shoulder view, keep the near character's silhouette soft at the edge of frame. Let the question begin before cutting to the listener. When the listener hides a key, stay on them through part of the answer. Check that the foreground shoulder leaves the fingers visible.
+- **Passing something across a table.** Place the prop between two profiles. Cut in close to show both grips. Once the prop changes hands, show the giver's empty hand. An insert can hide a tricky pose change only if the action matches on both sides of the cut.
+- **A chase.** Establish the direction once. Alternate long side views with brief details of contact. Before a reversal, show the obstacle and the slowdown. At the turn, change the direction of the torso before the character accelerates.
+- **An ominous pause.** Return to exactly the same locked-off angle. Keep the light, grain, and geometry identical. Replace one object. Hold the background steady as the character in the foreground begins to turn.
+- **Portrait video.** Stagger the characters in depth or split the action across two shots. Leave room for app controls and captions. On a small screen, check the eyes, fingers, end of the arc, edge of the prop, and final clue. Fill spare space with scenery if useful. A center crop often cuts one of the speakers out of frame.
 
-Шаблон строки для рабочей таблицы
+Use this row as a starting point for a shot list.
 
 ```text
-План | кадры [вход, выход) | что узнаём | кто смотрит куда | поза до → после
-центр и масштаб | ближний слой | кто держит вещь | звук | кадры проверки | стык
+Shot | frames [in, out) | what we learn | who looks where | pose before → after
+center and scale | foreground layer | who holds the prop | sound | frames to check | cut
 ```

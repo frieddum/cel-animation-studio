@@ -1,39 +1,39 @@
-# Мультфильм кодом · Cel Animation Studio
+# Cel Animation Studio · Make cartoons with code
 
-Один русскоязычный скилл для Codex и Claude Code. Дайте герою задачу, приложите свои рисунки, если они есть, и попросите собрать мультфильм. Агент пишет сцену, рисует и анимирует её кодом, расставляет звук и проверяет готовый MP4. Можно начать с одной фразы.
+A skill for Codex and Claude Code. Give your character a goal, attach any drawings you want to use, and ask for a cartoon. Your agent writes the scene, draws and animates it in code, adds sound, and checks the finished MP4. A single sentence is enough to get started.
 
-**[Скачать скилл ZIP](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/cel-animation-studio.zip)** · [Мультик со звуком](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/owl-wide.mp4) · [Вертикальная версия](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/owl-vertical.mp4) · [Рука и кнопка](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/button.mp4)
+**[Download the skill (ZIP)](https://github.com/frieddum/cel-animation-studio/releases/latest/download/cel-animation-studio.zip)** · [Watch with sound](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/owl-wide.mp4) · [Watch in portrait](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/owl-vertical.mp4) · [The hand and the button](https://github.com/frieddum/cel-animation-studio/releases/download/v1.0.0/button.mp4)
 
-![Ещё пять минут. Сова пытается утихомирить будильник](docs/demo.gif)
+![Five More Minutes. An owl tries to silence an alarm clock](docs/demo.gif)
 
-*Ещё пять минут* · 8 секунд, 5 планов, 192 кадра. GIF показывает уменьшенное превью. В MP4 есть звук.
+*Five More Minutes* · 8 seconds, 5 shots, 192 frames. The GIF is a small preview. The MP4 includes sound.
 
-## Если вы ни разу этого не делали
+## Your first cartoon
 
-1. Скачайте ZIP по ссылке выше и распакуйте. Внутри папки `cel-animation-studio` лежит `SKILL.md`. Откройте папку в Codex или Claude Code с доступом к файлам и терминалу.
-2. Отправьте агенту этот текст.
+1. Download the ZIP above and unzip it. Open the `cel-animation-studio` folder containing `SKILL.md` in Codex or Claude Code. Give the agent access to the files and terminal.
+2. Send your agent the following message.
 
-> Прочитай SKILL.md и просмотри код этого скилла. Установи целиком папку cel-animation-studio в мою папку скиллов для текущего агента, сохрани имеющиеся правки. Проверь Python, FFmpeg с libx264 и ffprobe. Создай отдельное окружение, установи зависимости из requirements.txt. Собери демо с совой в отдельной рабочей папке, проверь результат и дай мне ссылку на MP4. Если что-то отсутствует, помоги с установкой. Облачные сервисы не подключай.
+> Read SKILL.md and review the code in this skill. Install the entire cel-animation-studio folder in the skills directory for the agent I'm using. Preserve any edits I've already made. Check for Python, FFmpeg with libx264, and ffprobe. Create a separate environment and install the dependencies from requirements.txt. Build the owl demo in a separate working directory, check the result, and give me a link to the MP4. Help me install anything that's missing. Keep everything local and leave cloud services off.
 
-3. Откройте новый чат в папке своего проекта. Если агент не нашёл скилл, укажите путь к распакованному `SKILL.md`. Пример первого заказа
+3. Start a new chat in your project folder. If the agent can't find the skill, give it the path to the unzipped `SKILL.md`. Try a request like this one.
 
-> Используй cel-animation-studio. Сделай смешной мульт на 12 секунд про краба, который первый день работает в гардеробе. Он обязан вернуть ровно то, что сдали. Придумай три разных финала, выбери самый смешной без слов и собери его до MP4. Нарисуй новых персонажей. Покажи, что происходит с номерком и клешнями, проверь перекрытия. Добавь звуки. Дай мне готовый ролик, исходник и короткую версию для телефона.
+> Use cel-animation-studio to make a funny 12-second cartoon about a crab on his first day at the coat check. He has to give each customer back exactly what they handed in. Come up with three different endings. Pick the funniest one that works without dialogue and make it into an MP4. Draw original characters. Show what happens to the claim ticket and the crab's claws, and check which parts overlap. Add sound effects. Give me the finished video, the source file, and a short version for phones.
 
-Можно принести свой комикс, старую серию или только реплику. Для продолжения приложите последнюю принятую версию и укажите, что в ней важно сохранить. Если получилось странно, дайте таймкод и конкретное наблюдение. Например, «На 3,4 секунды клешня проходит сквозь стойку. Покажи соседние кадры и слои, исправь и пересобери».
+You can also bring a comic, an earlier episode, or just a line of dialogue. For a sequel, attach the last version you approved and say what needs to stay the same. If something looks odd, give the agent a timestamp and describe what you see. For example, “At 3.4 seconds the claw goes through the counter. Show me the frames on either side and the individual layers, fix the problem, and render it again.”
 
-## Что можно разбирать по кадрам
+## Look inside a frame
 
-![Рука нажимает кнопку на разной высоте](docs/arm.gif)
+![A hand presses a button at different heights](docs/arm.gif)
 
-В [этюде с кнопкой](assets/press.py) палец ведёт руку, плечо следует за корпусом, а положение локтя вычисляется по длине двух костей. В [истории про сову](assets/short.py) кончики крыла закрывают ручку будильника. Затем край банки закрывает циферблат. В сцене заданы точки, где программа проверяет реальное перекрытие рисунков.
+In the [button study](assets/press.py), the fingertip leads the hand, the shoulder follows the torso, and the lengths of the upper arm and forearm determine the elbow position. In the [owl short](assets/short.py), the tips of the wing cover the clock handle. Then the rim of the jar hides the clock face. The scene marks specific points where the renderer checks which drawing actually appears on top.
 
-![Прозрачные слои кадра 82 и готовая композиция](docs/layers.jpg)
+![Transparent layers and final composite for frame 82](docs/layers.jpg)
 
-Скилл даёт агенту методику и небольшой рендерер. Сам по себе Python запускает написанные сцены. Новый сюжет и новые движения требуют работы с кодом. Встроенные проверки ловят заданные ошибки, а выразительность, анатомию и комический ритм нужно оценить при просмотре.
+The skill gives your agent a production workflow and a small renderer. Python runs scenes that someone has written. A new story and new movements require changes to the code. The built-in checks catch specific errors. You'll still need to watch the film to judge the acting, anatomy, and comic timing.
 
-## Самостоятельный запуск
+## Run it yourself
 
-Нужны Python 3.10+, Pillow, NumPy, FFmpeg и ffprobe. [Подготовка окружения на Windows, macOS и Linux](references/build.md). После установки зависимостей используйте Python из этого окружения. Команды запускаются из папки скилла.
+You'll need Python 3.10 or later, Pillow, NumPy, FFmpeg, and ffprobe. See [setup instructions for Windows, macOS, and Linux](references/build.md). Once the dependencies are installed, use the Python interpreter from that environment. Run these commands from the skill folder.
 
 ```sh
 python scripts/studio.py --out build/wide --cels
@@ -43,14 +43,14 @@ python scripts/studio.py assets/press.py --out build/arm
 python scripts/studio.py --init work/film.py
 ```
 
-Первый ролик лежит в `build/wide/film.mp4`. Откройте `build/wide/qa` для просмотра планов и кадров вокруг каждого контакта. В `work/film.py` будет отдельная копия примера для изменений. После установки зависимостей оба примера собираются без сети и платных API.
+The first video is in `build/wide/film.mp4`. Open `build/wide/qa` to see the shot overview and the frames around each point of contact. The last command creates an editable copy of the owl scene in `work/film.py`. Once you've installed the dependencies, you can build both demos offline without paid APIs.
 
-При ручной установке скопируйте папку целиком в `~/.codex/skills/cel-animation-studio` или `~/.claude/skills/cel-animation-studio`. Проверьте, что `SKILL.md` лежит сразу внутри этой папки. В исходном репозитории есть тесты. Запуск из корня — `python -m unittest discover -s tests -v`.
+To install the skill manually, copy the whole folder to `~/.codex/skills/cel-animation-studio` or `~/.claude/skills/cel-animation-studio`. Check that `SKILL.md` sits directly inside that folder. The source repository includes tests. Run `python -m unittest discover -s tests -v` from the repository root.
 
-## Что внутри одного скилла
+## What's in the skill
 
-- [Сюжет, юмор и выбор техники](references/story.md) — от камерного ситкома и бумажных декораций до пикселей, вебтуна и хоррора. Как из серии сделать самостоятельный короткий ролик.
-- [Камера и монтаж](references/camera.md) — планы, ось, взгляды, реакция, склейка на движении и вертикальная постановка.
-- [Движение и перекрытия](references/motion.md) — сменные позы, вес, шаг, руки, манжеты, тени и передача предмета.
-- [Сборка](references/build.md) — свой первый файл сцены, прозрачные PNG, отдельный план и повторная сборка кадра из слоёв.
-- [Проверка и выпуск](references/review.md) — как найти причину дефекта, озвучить реплики, сверить субтитры и собрать лёгкую копию для отправки.
+- [Story, comedy, and visual style](references/story.md) covers everything from a single-room sitcom and paper sets to pixel art, webtoons, and horror. It also shows how to turn an episode into a standalone short.
+- [Camera and editing](references/camera.md) covers shot size, the line of action, eyelines, reactions, cutting on movement, and staging for portrait video.
+- [Motion and layering](references/motion.md) covers replacement drawings, weight, walk cycles, hands, cuffs, shadows, and passing a prop between characters.
+- [Building a film](references/build.md) walks you through writing a scene, saving transparent PNGs, rendering a single shot, and rebuilding a frame from its layers.
+- [Review and delivery](references/review.md) shows how to trace a visual error, record dialogue, check subtitles, and export a smaller copy to share.

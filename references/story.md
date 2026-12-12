@@ -1,40 +1,40 @@
-# От характера до шутки и серии
+# Character, comedy, and episodes
 
-## Начни с выбора
+## Start with a choice
 
-«Ему неловко» трудно сыграть. «Он приходит за забытой шляпой, видит, что в ней уже спят, и тихо забирает только перо» даёт актёру цель, замеченную деталь и выбор. Запиши три видимых изменения. Удали любую фразу, без которой они читаются так же.
+“He feels awkward” is hard to act. “He comes back for the hat he left behind, notices someone asleep in it, and quietly takes just the feather” gives the actor a goal, a discovery, and a choice. Write down three changes we can see. Cut any line the audience can do without.
 
-Для серии заведи маленький журнал. В каждой строке держи номер сцены, время, место, цель, кто что знает, что у кого в руках, состояние предмета до и после, последний принятый рисунок и файл звука. Перед следующей серией открой последний принятый кадр и список незакрытых обещаний. Учти манеру речи, ограничения мира и авторские запреты. Правило одной вселенной не переноси на другую.
+For a series, keep a short continuity log. Give each scene a row with its number, time, place, goal, who knows what, who's holding what, the prop's state before and after the action, the last approved drawing, and the audio file. Before starting the next episode, open the last approved frame and the list of loose ends. Respect the characters' speech patterns, the rules of their world, and the creator's boundaries. Keep each story world's rules specific to that world.
 
-## Как добыть смешной финал
+## Find a funny ending
 
-Возьми одно узнаваемое желание. Герой действует всерьёз. Придумай три последствия, которые требуют разных последних рисунков. Допустим, вахтёр в библиотеке хочет тишины.
+Start with one familiar desire. Let the character take it seriously. Invent three consequences that call for different final drawings. Suppose a library attendant wants silence.
 
-| Механика | Действие | Последний видимый факт |
+| Comic device | Action | What we see at the end |
 |---|---|---|
-| Буквальное исполнение | Вахтёр прикладывает палец к губам у портрета певца | Певец закрывает рот. Скрипач за ним откладывает смычок и начинает дирижировать паузой |
-| Цена победы | Он подбивает ножки стульев войлоком. Проверяет. Ни звука | Все сидящие бесшумно съезжаются по наклонному полу к его столу |
-| Смена статуса | Он гремит связкой ключей, разыскивая источник звона | Маленький читатель бережно отбирает ключи и выдаёт ему номерок |
+| Taking a request literally | The attendant holds a finger to his lips in front of a portrait of a singer | The singer closes his mouth. The violinist behind him puts down his bow and starts conducting the silence |
+| The price of success | He puts felt pads on the chair legs and tests them. Silence | Every seated reader glides soundlessly down the sloping floor toward his desk |
+| A reversal of roles | He rattles his keys as he searches for the source of a jingling sound | A young reader gently takes the keys from him and hands him a claim ticket |
 
-Выбери вариант, где герой сам вызвал результат. Во втором заранее дай увидеть наклон по уровню воды в стакане. Собери тихую пробу. Когда все уткнулись в стол, выдержи мгновение. Пусть вахтёр аккуратно подложит войлок под стакан. Реплика про тишину здесь съест второй смешок.
+Choose the ending the character brings about through his own actions. For the second version, let the waterline in a glass give an early hint of the slope. Make a silent test. When everyone bumps up against the desk, hold for a beat. Let the attendant carefully slip a felt pad under the glass. A line about keeping quiet would cost you that second laugh.
 
-Проверяй паузу двумя монтажами. При 24 кадрах/с сравни 5 и 12 кадров ожидания, оставь самый короткий вариант, в котором зритель успевает поверить в успех. Посмотри один раз без звука и один раз с закрытым последним планом. Если концовку уже выдал реквизит, отложи его появление. Если непонятно, откуда взялась беда, верни причину. Если шутка целиком живёт в подписи, поставь героя перед конкретным выбором.
+Try two cuts to test the pause. At 24 fps, compare a five-frame wait with a twelve-frame wait. Keep the shortest one that gives the audience time to believe the plan worked. Watch once on mute and once with the final shot hidden. If a prop gives away the ending, bring it in later. If the trouble seems to come out of nowhere, put the cause back in. If the caption carries the whole joke, give the character a concrete choice to make.
 
-**Речь.** Прочитай вслух. Отдай каждому свою задачу, длину фразы и словарь. Неловкий ответ может прийти жестом через два плана. Убери универсальную иронию, объяснение метафоры, мораль и вторую реплику, повторяющую картинку. Сохрани авторский абсурд и грубость, когда они принадлежат персонажу. Не обещай, что всем будет смешно.
+**Dialogue.** Read it aloud. Give each character a distinct goal, sentence length, and vocabulary. An awkward answer can arrive as a gesture two shots later. Cut the generic wisecracks, explanations of metaphors, morals, and lines that repeat what we already see. Keep the creator's absurdity and rough language when they belong to the character. Never promise that everyone will laugh.
 
-## Выбери пластический язык
+## Choose a visual style
 
-| Задача | Как поставить и собрать | Что ломает эффект |
+| Style | How to stage and build it | What breaks the effect |
 |---|---|---|
-| Рисованный абсурдный ситком | Закрепи облик в фас, профиль и три четверти. Подготовь сидячие позы, хват, реакцию и рот. Сохраняй серьёзное лицо при странном правиле | Каждый говорит одним голосом, герой всё время подпрыгивает |
-| Кукольная комнатка | Нарисуй план декорации, опорные точки, глубину полок, мягкие контактные тени. Держи позу два-три кадра, играй небольшими поворотами | Мебель меняет размер, у куклы скользит опора |
-| Бумажная история | Раздели детали по сгибам. Свяжи створку с петлёй, при подъёме меняй ширину плоскости, оборот и тень. Оставь бумажное волокно на детали | Текстура ползёт в экранных координатах, при сгибе появляется вторая рука |
-| Пиксельный ролик | Рисуй на малой сетке с палитрой и раздельными циклами шага и лица. Привяжи ступни к целым пикселям. Увеличивай целым множителем через nearest | Дрожь на полпикселя, сглаженный контур и нечитаемый текст после кодека |
-| Вертикальный комикс | Сверь исходные панели и реплики. Преврати длинный пробел прокрутки в ожидание или звук за кадром. Дорисуй промежуточный жест | Проезд камеры по странице раскрывает следующую панель |
-| Диалоговая анимация | Уточни, кто слушает и кто меняет решение. Подготовь отдельные веки, зрачки, рот и поворот головы. Дай реакцию поверх конца чужой речи | Рот двигается под музыку, все моргают одновременно |
-| Тихий хоррор | Дай заметить норму в повторяемой композиции. Измени один предмет, оставь герою время проверить увиденное. Сохраняй источник фонового звука | Случайные дефекты слоёв зритель принимает за улику |
-| Короткая история о животном | Изучи реальные опору, походку и сигналы ушей или хвоста. Рассказ веди через поступок. Факты о реальном животном проверь отдельно | Лапы двигаются как руки человека без причины, выдуманная история выдана за факт |
+| Hand-drawn absurdist sitcom | Establish front, profile, and three-quarter views. Prepare seated poses, grips, reactions, and mouth shapes. Keep a straight face when the rules get strange | Everyone sounds alike and the character bounces all the time |
+| Miniature puppet set | Draw a floor plan, mark contact points and shelf depths, and add soft contact shadows. Hold poses for two or three frames and act through small turns | Furniture changes size or a planted foot slides |
+| Paper animation | Separate pieces at the folds. Attach a flap to its hinge. As it lifts, change its apparent width, show the reverse, and move the shadow. Keep paper fibers fixed to the piece | The texture slides across the screen or a second hand appears at a fold |
+| Pixel art | Use a small grid, a limited palette, and separate cycles for walking and facial movement. Snap feet to whole pixels. Scale up by an integer factor with nearest-neighbor sampling | Half-pixel jitter, softened outlines, and text that becomes illegible after encoding |
+| Vertical comic | Check the original panels and dialogue. Turn a long scrolling gap into a pause or an offscreen sound. Draw the gesture that connects the panels | A camera move down the page reveals the next panel too early |
+| Dialogue scene | Decide who's listening and who changes their mind. Prepare separate eyelids, pupils, mouths, and head turns. Let one character react before the other finishes speaking | Mouths move to music or everyone blinks together |
+| Quiet horror | Establish what's normal by repeating a composition. Change one object and let the character check what they saw. Keep the source of the ambient sound consistent | Viewers mistake accidental layer errors for clues |
+| Animal short | Study how the animal supports its weight, walks, and signals with its ears or tail. Tell the story through action. Check any claims about a real animal separately | Paws behave like human hands for no reason or an invented story is presented as fact |
 
-## Из выпуска в короткую версию
+## Turn an episode into a short
 
-Найди самостоятельный поворот. Первая картинка показывает конкретную неприятность. В середине зритель понимает, чего добивается герой. В конце отдай обещанную шутку. Только потом предложи понятный путь к продолжению, если он существует. Например, «Как они потом поднимались в гору — в полной серии в профиле». Проверь ссылку и наличие этой сцены до использования. Если продолжения ещё нет, подойдёт короткая петля с новым смыслом начального кадра. Под публикацию подготовь обложку без спойлера и короткую подпись. Отправка и размещение выполняются по отдельной просьбе.
+Find a twist that stands on its own. Show a specific problem in the first image. By the middle, the audience should know what the character wants. Deliver the promised joke at the end. Only then point to the rest of the story, if there is more. For example, “See how they got back uphill in the full episode on our profile.” Check the link and make sure the episode includes that scene before using the line. If there's no follow-up yet, try a short loop that gives the opening frame a new meaning. For publication, prepare a spoiler-free cover and a brief caption. Send or publish the work only on a separate request.
